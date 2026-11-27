@@ -1,0 +1,1 @@
+print("Nettoyage des données de ventes")
